@@ -1,0 +1,11 @@
+[project]
+name = "yt-dlp-nijapanese"
+version = "2026.12.20"
+description = "yt-dlp plugin to extract videos from nijapanese.com"
+
+[project.entry-points."yt_dlp_plugins.extractor"]
+NiJapanese = "yt_dlp_plugins.extractor.nijapanese:NiJapaneseIE"
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
